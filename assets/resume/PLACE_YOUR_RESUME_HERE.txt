@@ -1,0 +1,9 @@
+Put your real resume PDF in this folder and name it exactly:
+
+    Mohammed_Bilal_Resume.pdf
+
+The download button on the site links to:
+    assets/resume/Mohammed_Bilal_Resume.pdf
+
+If you want a different filename, update the href in index.html
+(search for "btn-download") to match.
